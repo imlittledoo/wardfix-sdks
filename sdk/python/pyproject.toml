@@ -1,0 +1,23 @@
+# For PyPI. The download on a product's page is the same wardfix_sdk.py with that product's values filled in.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wardfix-sdk"
+dynamic = ["version"]
+description = "Wardfix client: licenses, offline passes, signed updates and security notices for your program"
+readme = "PYPI.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = ["cryptography>=42", "requests>=2.31"]
+keywords = ["license", "licensing", "updates", "wardfix"]
+
+[project.urls]
+Source = "https://github.com/imlittledoo/wardfix-sdks"
+
+[tool.setuptools]
+py-modules = ["wardfix_sdk"]
+
+[tool.setuptools.dynamic]
+version = {attr = "wardfix_sdk.__version__"}

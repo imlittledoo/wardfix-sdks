@@ -11,9 +11,9 @@ import (
 	"runtime"
 	"sync"
 
-	"wardfix"
-	"wardfix/internal/core"
-	"wardfix/internal/vectors"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/vectors"
 )
 
 // --- the live part -----------------------------------------------------------------------------------------

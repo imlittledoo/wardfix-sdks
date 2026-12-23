@@ -2,7 +2,10 @@
   "name": "wardfix-sdk",
   "version": "1.0.0",
   "description": "Licenses, offline passes, signed updates and security notices for programs on Node.js and Electron (main process)",
-  "private": true,
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/imlittledoo/wardfix-sdks.git", "directory": "sdk/javascript" },
+  "keywords": ["license", "licensing", "updates", "wardfix"],
+  "files": ["index.js", "index.mjs", "index.d.ts", "index.d.mts", "browser.js", "lib/", "README.md"],
   "main": "./index.js",
   "types": "./index.d.ts",
   "exports": {

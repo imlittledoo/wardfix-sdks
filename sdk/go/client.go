@@ -15,7 +15,7 @@ import (
 	"sync"
 	"time"
 
-	"wardfix/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
 )
 
 type session struct {

@@ -5,7 +5,9 @@ edition = "2021"
 rust-version = "1.89"
 description = "Wardfix client SDK, protocol wardfix/v1: sign-in, offline pass, signed updates and notices"
 license = "MIT"
-publish = false
+repository = "https://github.com/imlittledoo/wardfix-sdks"
+readme = "README.md"
+keywords = ["license", "licensing", "updates", "wardfix"]
 
 [lib]
 name = "wardfix_sdk"

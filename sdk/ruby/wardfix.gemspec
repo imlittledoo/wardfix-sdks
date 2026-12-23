@@ -10,6 +10,8 @@ Gem::Specification.new do |spec|
   spec.name = "wardfix"
   spec.version = Wardfix::VERSION
   spec.summary = "Wardfix SDK: sign-in, offline use, updates and security notices"
+  spec.license = "MIT"
+  spec.homepage = "https://github.com/imlittledoo/wardfix-sdks"
   spec.authors = ["Wardfix"]
   spec.required_ruby_version = ">= 3.3"
   spec.files = Dir.chdir(__dir__) { Dir["lib/**/*.rb", "README.md", "example.rb"] }

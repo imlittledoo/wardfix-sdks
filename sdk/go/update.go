@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	"wardfix/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
 )
 
 // openCall is a call that works before a sign-in too. It uses the signed-in session if there is one, otherwise a side

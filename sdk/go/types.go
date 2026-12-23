@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"wardfix/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
 )
 
 // Version of this SDK.

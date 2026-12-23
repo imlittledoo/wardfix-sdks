@@ -1,16 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- For programs that build with Maven. It builds only the SDK (src/main/java) and needs no dependency. NOT RUN: there was no
-     Maven on the computer where this SDK was written; it was built with build.sh, which is what README.md describes. -->
+<!-- For Maven Central and for programs that build with Maven. It builds only the SDK (src/main/java) and needs no dependency.
+     NOT RUN: there was no Maven on the computer where this SDK was written; it was built and tested with build.sh.
+     A release (mvn -P release deploy) also makes the source and javadoc jars, signs everything with GPG and uploads it
+     through the Central Portal; the publishing workflow of the repository does that for a tag java-v<version>. -->
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
-  <groupId>wardfix</groupId>
+  <groupId>com.wardfix</groupId>
   <artifactId>wardfix-sdk</artifactId>
   <version>1.0.0</version>
   <packaging>jar</packaging>
   <name>Wardfix SDK for Java</name>
+  <description>Wardfix client: licenses, offline passes, signed updates and security notices for your program</description>
+  <url>https://github.com/imlittledoo/wardfix-sdks</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/license/mit</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>Wardfix</name>
+      <url>https://wardfix.com</url>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:https://github.com/imlittledoo/wardfix-sdks.git</connection>
+    <developerConnection>scm:git:https://github.com/imlittledoo/wardfix-sdks.git</developerConnection>
+    <url>https://github.com/imlittledoo/wardfix-sdks/tree/main/sdk/java</url>
+  </scm>
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
+  <profiles>
+    <profile>
+      <id>release</id>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-source-plugin</artifactId>
+            <version>3.3.1</version>
+            <executions><execution><id>sources</id><goals><goal>jar-no-fork</goal></goals></execution></executions>
+          </plugin>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-javadoc-plugin</artifactId>
+            <version>3.11.2</version>
+            <configuration><doclint>none</doclint></configuration>
+            <executions><execution><id>javadoc</id><goals><goal>jar</goal></goals></execution></executions>
+          </plugin>
+          <plugin>
+            <groupId>org.apache.maven.plugins</groupId>
+            <artifactId>maven-gpg-plugin</artifactId>
+            <version>3.2.7</version>
+            <executions><execution><id>sign</id><phase>verify</phase><goals><goal>sign</goal></goals></execution></executions>
+          </plugin>
+          <plugin>
+            <groupId>org.sonatype.central</groupId>
+            <artifactId>central-publishing-maven-plugin</artifactId>
+            <version>0.7.0</version>
+            <extensions>true</extensions>
+            <configuration>
+              <publishingServerId>central</publishingServerId>
+              <autoPublish>true</autoPublish>
+            </configuration>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+  </profiles>
 </project>

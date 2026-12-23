@@ -20,7 +20,7 @@ import (
 	"testing"
 	"time"
 
-	"wardfix/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
 )
 
 const testApp = "bbbbbbbbbbbbbbbbbbbbbbbbbb"

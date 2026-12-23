@@ -18,7 +18,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"wardfix/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
 )
 
 const (

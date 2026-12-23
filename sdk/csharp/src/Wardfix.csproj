@@ -19,6 +19,11 @@
     <Description>Signs customers in at a Wardfix license server, keeps programs running without a connection for a time the company chose, and finds, downloads and checks signed updates.</Description>
     <PackageTags>license;licensing;update;wardfix</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Authors>Wardfix</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/imlittledoo/wardfix-sdks/tree/main/sdk/csharp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/imlittledoo/wardfix-sdks</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
   </PropertyGroup>
 
   <ItemGroup>

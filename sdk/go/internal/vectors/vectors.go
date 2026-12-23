@@ -11,7 +11,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"wardfix/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
 )
 
 // Args are the arguments of a command or a vector.

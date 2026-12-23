@@ -5,7 +5,7 @@ import (
 	"math/rand/v2"
 	"time"
 
-	"wardfix/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
 )
 
 // The heartbeat is one goroutine. It never keeps the process alive (Go ends when main returns), and a panic inside it is

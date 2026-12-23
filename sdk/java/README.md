@@ -23,7 +23,7 @@ the SDK (`5.0`, `true` and `"5"` are never the number 5).
     sh sdk/java/build.sh build        # makes sdk/java/build/wardfix-sdk.jar
 
 Put `wardfix-sdk.jar` on the class path of your program (with Maven: `mvn install` in this folder, then depend on
-`wardfix:wardfix-sdk:1.0.0`; not tried). Put the `sdk-config.json` from your product's page in the dashboard next to your program.
+`com.wardfix:wardfix-sdk:1.0.0`; not tried; that is also its name on Maven Central once it is published). Put the `sdk-config.json` from your product's page in the dashboard next to your program.
 It contains only public values: the server address, the IDs of your product and its public keys. Never load these from a server
 at run time: the keys are how your program recognises a false server.
 

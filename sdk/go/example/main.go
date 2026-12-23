@@ -12,7 +12,7 @@ import (
 	"os"
 	"strings"
 
-	"wardfix"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go"
 )
 
 func main() {

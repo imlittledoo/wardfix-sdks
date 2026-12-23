@@ -22,13 +22,17 @@ Test your own program on the systems you ship it for.
 
 ## Install
 
-The module path is `wardfix`. Copy this folder into your project, for example as `third_party/wardfix`, and add to your
-`go.mod`:
+```
+go get github.com/imlittledoo/wardfix-sdks/sdk/go@latest
+```
 
+The package is called `wardfix`:
+
+```go
+import wardfix "github.com/imlittledoo/wardfix-sdks/sdk/go"
 ```
-require wardfix v0.0.0
-replace wardfix => ./third_party/wardfix
-```
+
+Versions are tags of the public repository named `sdk/go/v1.0.0` and so on.
 
 ## The whole integration
 

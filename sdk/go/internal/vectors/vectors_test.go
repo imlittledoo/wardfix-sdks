@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"testing"
 
-	"wardfix/internal/core"
+	"github.com/imlittledoo/wardfix-sdks/sdk/go/internal/core"
 )
 
 // Every case of sdk/conformance/vectors.json, through the same functions the client uses.

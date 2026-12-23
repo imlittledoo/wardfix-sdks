@@ -1,4 +1,4 @@
-module wardfix
+module github.com/imlittledoo/wardfix-sdks/sdk/go
 
 go 1.26.0
 
