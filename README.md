@@ -1,3 +1,5 @@
+<p><img src="logo.svg" alt="Wardfix" width="72" height="72"></p>
+
 # Wardfix SDKs
 
 Client libraries for [Wardfix](https://wardfix.com): licenses, offline passes, signed updates and security notices for the
