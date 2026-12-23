@@ -1,4 +1,4 @@
-<p><img src="logo.svg" alt="Wardfix" width="72" height="72"></p>
+<p><img src="banner.png" alt="Wardfix SDKs" width="100%"></p>
 
 # Wardfix SDKs
 
