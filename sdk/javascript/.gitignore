@@ -1,0 +1,4 @@
+# Nothing here is built and nothing is fetched. If you use npm in this folder all the same, its files stay out of git.
+node_modules/
+package-lock.json
+sdk-config.json

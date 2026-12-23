@@ -1,0 +1,7 @@
+# Build output and the files of IDEs. Libraries come from NuGet and are never committed.
+bin/
+obj/
+.vs/
+*.user
+packages.lock.json
+__pycache__/

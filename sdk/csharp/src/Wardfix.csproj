@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- .NET Standard 2.0 covers .NET Framework 4.7.2 and later, and every current .NET. -->
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <!-- The compiler that comes with Windows understands C# 5 only, and check.py uses it. Keep it that way. -->
+    <LangVersion>5</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>Wardfix</RootNamespace>
+    <AssemblyName>Wardfix</AssemblyName>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Deterministic>true</Deterministic>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+
+    <PackageId>Wardfix</PackageId>
+    <Version>1.0.0</Version>
+    <Title>Wardfix SDK for .NET</Title>
+    <Description>Signs customers in at a Wardfix license server, keeps programs running without a connection for a time the company chose, and finds, downloads and checks signed updates.</Description>
+    <PackageTags>license;licensing;update;wardfix</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../README.md" Pack="true" PackagePath="/" />
+    <!-- Ed25519, X25519 and ChaCha20-Poly1305, which .NET Framework does not have. Exactly this version was tested. -->
+    <PackageReference Include="BouncyCastle.Cryptography" Version="[2.7.0]" />
+  </ItemGroup>
+
+</Project>

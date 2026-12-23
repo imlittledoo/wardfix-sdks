@@ -1,0 +1,3 @@
+# Build output of build.sh and of Maven
+build/
+target/

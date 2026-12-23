@@ -1,0 +1,8 @@
+# What a build, Bundler or a test run leaves here
+*.gem
+/pkg/
+/.bundle/
+/vendor/
+Gemfile.lock
+/coverage/
+__pycache__/
